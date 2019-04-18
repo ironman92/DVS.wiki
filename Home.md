@@ -1,4 +1,5 @@
-#Data Validation Script
+# Data Validation Script
+
 The purpose of DVS is to provide a unified platform for validating data, cross platform. For example, have a web browser validate a form pre-submit, then have the server run the same validation before saving data. This logic provides a clean interface in the browser while forcing clean data on the server while only needing to maintain one validation script.
 
 An example script might look like:
