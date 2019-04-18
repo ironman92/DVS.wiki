@@ -14,4 +14,4 @@ An example script might look like:
 	OR	EMPTY Climb_Level_3
 		NOT EMPTY Time_Level_3
 
-See the 
+See the [Command Listing](Command-Listing)
