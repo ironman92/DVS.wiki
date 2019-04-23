@@ -5,8 +5,10 @@
 | NOT | 1 |
 | SET | 1 |
 | EMPTY | 1 |
+| ERROR | 2 |
 | ANY | (2) |
 | ALL | (2) |
+| MATCH | 2 |
 | BETWEEN | 3 |
 | > | 2 |
 | < | 2 |
